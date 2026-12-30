@@ -1,6 +1,6 @@
-# 🤖 BB Agent Report – 2026-12-29
+# 🤖 BB Agent Report – 2026-12-30
 
-*Automatisch generiert: 2026-12-29 14:46 UTC*
+*Automatisch generiert: 2026-12-30 13:54 UTC*
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### ❌ Nicht erreichbare Tools
 
-- **crt.sh** — Timeout
+- **crt.sh** — 502
 - **Shodan** — 403
 - **Censys** — 403
 - **SecurityTrails** — 403
@@ -28,14 +28,14 @@
 
 | CVE | Produkt | Hinzugefügt | Patch-Frist |
 |-----|---------|-------------|-------------|
+| `CVE-2026-161211` | Validator – Nu.Validator | 2026-12-29 | 2027-01-01 |
+| `CVE-2026-52728` | pluginsGLPI – GenericObject | 2026-12-29 | 2027-01-01 |
+| `CVE-2020-15175` | GLPI Project / Teclib – GLPI | 2026-12-29 | 2027-01-01 |
+| `CVE-2026-149358` | CAREL – boss Supervisors | 2026-12-29 | 2027-01-01 |
 | `CVE-2026-152654` | SonicWall – SMA1000 Appliances | 2026-12-28 | 2026-12-31 |
 | `CVE-2026-139968` | Six Apart – Movable Type | 2026-12-28 | 2026-12-31 |
 | `CVE-2026-155261` | Rocket Software – Rocket Terminal Emulator | 2026-12-28 | 2026-12-31 |
 | `CVE-2026-156442` | Quantum – CatDV | 2026-12-23 | 2026-12-26 |
-| `CVE-2026-156441` | Quantum – CatDV | 2026-12-23 | 2026-12-26 |
-| `CVE-2026-125615` | Six Apart – Movable Type | 2026-12-23 | 2026-12-26 |
-| `CVE-2026-144980` | Six Apart – Movable Type | 2026-12-23 | 2026-12-26 |
-| `CVE-2026-138442` | ServiceNow – ServiceNow AI Platform | 2026-12-22 | 2026-12-25 |
 
 ---
 
@@ -53,20 +53,20 @@
 
 ## 🐙 GitHub Trending Security-Repos (letzte 30 Tage)
 
-- ⭐ 55,433 &nbsp; **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a `ai-penetration-testing` `ai-security` `api-security`
-- ⭐ 21,046 &nbsp; **[bee-san/RustScan](https://github.com/bee-san/RustScan)** — 🤖 The Modern Port Scanner 🤖 `docker` `hacking` `hacktoberfest`
-- ⭐ 15,208 &nbsp; **[maurosoria/dirsearch](https://github.com/maurosoria/dirsearch)** — Web path scanner `appsec` `brute` `bug-bounty`
-- ⭐ 14,916 &nbsp; **[juice-shop/juice-shop](https://github.com/juice-shop/juice-shop)** — OWASP Juice Shop: Probably the most modern and sophisticated insecure web application `application-security` `appsec` `ctf`
-- ⭐ 10,780 &nbsp; **[OWASP/wstg](https://github.com/OWASP/wstg)** — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web a `application-security` `appsec` `best-practices`
-- ⭐ 8,502 &nbsp; **[six2dez/reconftw](https://github.com/six2dez/reconftw)** — reconFTW is a tool designed to perform automated recon on a target domain by running the best set of `bug-bounty` `bugbounty` `bugbounty-tool`
-- ⭐ 8,346 &nbsp; **[trickest/cve](https://github.com/trickest/cve)** — Gather and update all available and newest CVEs with their PoC. `cve` `cve-poc` `exploit`
-- ⭐ 7,404 &nbsp; **[infoslack/awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking)** — A list of web application security `appsec` `hacking` `hacking-tools`
+- ⭐ 55,563 &nbsp; **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a `ai-penetration-testing` `ai-security` `api-security`
+- ⭐ 21,051 &nbsp; **[bee-san/RustScan](https://github.com/bee-san/RustScan)** — 🤖 The Modern Port Scanner 🤖 `docker` `hacking` `hacktoberfest`
+- ⭐ 15,205 &nbsp; **[maurosoria/dirsearch](https://github.com/maurosoria/dirsearch)** — Web path scanner `appsec` `brute` `bug-bounty`
+- ⭐ 14,925 &nbsp; **[juice-shop/juice-shop](https://github.com/juice-shop/juice-shop)** — OWASP Juice Shop: Probably the most modern and sophisticated insecure web application `application-security` `appsec` `ctf`
+- ⭐ 10,792 &nbsp; **[OWASP/wstg](https://github.com/OWASP/wstg)** — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web a `application-security` `appsec` `best-practices`
+- ⭐ 8,348 &nbsp; **[trickest/cve](https://github.com/trickest/cve)** — Gather and update all available and newest CVEs with their PoC. `cve` `cve-poc` `exploit`
+- ⭐ 8,258 &nbsp; **[v1s1t0r1sh3r3/airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon)** — This is a multi-use bash script for Linux systems to audit wireless networks. `aircrack` `bash` `beef`
+- ⭐ 7,403 &nbsp; **[infoslack/awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking)** — A list of web application security `appsec` `hacking` `hacking-tools`
 
 ---
 
 ## 📈 Änderungsstatistik
 
-- Status-Updates (online/offline): **1**
+- Status-Updates (online/offline): **0**
 - Tools gesamt im Dashboard: **62**
 
 ---
