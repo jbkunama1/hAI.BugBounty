@@ -1,6 +1,6 @@
-# 🤖 BB Agent Report – 2026-12-30
+# 🤖 BB Agent Report – 2026-12-31
 
-*Automatisch generiert: 2026-12-30 13:54 UTC*
+*Automatisch generiert: 2026-12-31 14:08 UTC*
 
 ---
 
@@ -8,16 +8,17 @@
 
 | | Anzahl |
 |---|---|
-| ✅ Online | 57 |
-| ❌ Offline / Fehler | 5 |
+| ✅ Online | 56 |
+| ❌ Offline / Fehler | 6 |
 | 📦 Gesamt geprüft | 62 |
 
 ### ❌ Nicht erreichbare Tools
 
-- **crt.sh** — 502
+- **crt.sh** — Timeout
 - **Shodan** — 403
 - **Censys** — 403
 - **SecurityTrails** — 403
+- **Wayback Machine** — Nicht erreichbar
 - **Whois Lookup** — 405
 
 ---
@@ -28,14 +29,14 @@
 
 | CVE | Produkt | Hinzugefügt | Patch-Frist |
 |-----|---------|-------------|-------------|
-| `CVE-2026-161211` | Validator – Nu.Validator | 2026-12-29 | 2027-01-01 |
-| `CVE-2026-52728` | pluginsGLPI – GenericObject | 2026-12-29 | 2027-01-01 |
-| `CVE-2020-15175` | GLPI Project / Teclib – GLPI | 2026-12-29 | 2027-01-01 |
-| `CVE-2026-149358` | CAREL – boss Supervisors | 2026-12-29 | 2027-01-01 |
-| `CVE-2026-152654` | SonicWall – SMA1000 Appliances | 2026-12-28 | 2026-12-31 |
-| `CVE-2026-139968` | Six Apart – Movable Type | 2026-12-28 | 2026-12-31 |
-| `CVE-2026-155261` | Rocket Software – Rocket Terminal Emulator | 2026-12-28 | 2026-12-31 |
-| `CVE-2026-156442` | Quantum – CatDV | 2026-12-23 | 2026-12-26 |
+| `CVE-2026-107105` | Trellix – Trellix HX Console | 2026-12-30 | 2027-01-02 |
+| `CVE-2026-149566` | Broadcom – VMware vCenter | 2026-12-30 | 2027-01-02 |
+| `CVE-2026-13403` | Trellix – Trellix HX Console | 2026-12-30 | 2027-01-02 |
+| `CVE-2026-107101` | Trellix – Trellix HX Console | 2026-12-30 | 2027-01-02 |
+| `CVE-2026-94182` | PaperCut – PaperCut NG/MF | 2026-12-30 | 2027-01-02 |
+| `CVE-2026-160616` | PaperCut – PaperCut NG/MF | 2026-12-30 | 2027-01-13 |
+| `CVE-2026-160618` | PaperCut – NG/MF | 2026-12-30 | 2027-01-13 |
+| `CVE-2026-160619` | PaperCut – MF | 2026-12-30 | 2027-01-02 |
 
 ---
 
@@ -53,20 +54,20 @@
 
 ## 🐙 GitHub Trending Security-Repos (letzte 30 Tage)
 
-- ⭐ 55,563 &nbsp; **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a `ai-penetration-testing` `ai-security` `api-security`
-- ⭐ 21,051 &nbsp; **[bee-san/RustScan](https://github.com/bee-san/RustScan)** — 🤖 The Modern Port Scanner 🤖 `docker` `hacking` `hacktoberfest`
-- ⭐ 15,205 &nbsp; **[maurosoria/dirsearch](https://github.com/maurosoria/dirsearch)** — Web path scanner `appsec` `brute` `bug-bounty`
-- ⭐ 14,925 &nbsp; **[juice-shop/juice-shop](https://github.com/juice-shop/juice-shop)** — OWASP Juice Shop: Probably the most modern and sophisticated insecure web application `application-security` `appsec` `ctf`
-- ⭐ 10,792 &nbsp; **[OWASP/wstg](https://github.com/OWASP/wstg)** — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web a `application-security` `appsec` `best-practices`
-- ⭐ 8,348 &nbsp; **[trickest/cve](https://github.com/trickest/cve)** — Gather and update all available and newest CVEs with their PoC. `cve` `cve-poc` `exploit`
-- ⭐ 8,258 &nbsp; **[v1s1t0r1sh3r3/airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon)** — This is a multi-use bash script for Linux systems to audit wireless networks. `aircrack` `bash` `beef`
+- ⭐ 55,798 &nbsp; **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a `ai-penetration-testing` `ai-security` `api-security`
+- ⭐ 21,056 &nbsp; **[bee-san/RustScan](https://github.com/bee-san/RustScan)** — 🤖 The Modern Port Scanner 🤖 `docker` `hacking` `hacktoberfest`
+- ⭐ 15,206 &nbsp; **[maurosoria/dirsearch](https://github.com/maurosoria/dirsearch)** — Web path scanner `appsec` `brute` `bug-bounty`
+- ⭐ 14,938 &nbsp; **[juice-shop/juice-shop](https://github.com/juice-shop/juice-shop)** — OWASP Juice Shop: Probably the most modern and sophisticated insecure web application `application-security` `appsec` `ctf`
+- ⭐ 10,802 &nbsp; **[OWASP/wstg](https://github.com/OWASP/wstg)** — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web a `application-security` `appsec` `best-practices`
+- ⭐ 8,353 &nbsp; **[trickest/cve](https://github.com/trickest/cve)** — Gather and update all available and newest CVEs with their PoC. `cve` `cve-poc` `exploit`
+- ⭐ 8,260 &nbsp; **[v1s1t0r1sh3r3/airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon)** — This is a multi-use bash script for Linux systems to audit wireless networks. `aircrack` `bash` `beef`
 - ⭐ 7,403 &nbsp; **[infoslack/awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking)** — A list of web application security `appsec` `hacking` `hacking-tools`
 
 ---
 
 ## 📈 Änderungsstatistik
 
-- Status-Updates (online/offline): **0**
+- Status-Updates (online/offline): **1**
 - Tools gesamt im Dashboard: **62**
 
 ---
